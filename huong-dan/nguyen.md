@@ -4,7 +4,7 @@ Ba lượt: **1, 4, 7**. Đọc trước `huong-dan/chung.md` (thứ tự, quy t
 
 ## Lượt 0 · Chuẩn bị fork (trước lượt 1)
 
-1. ✓ Đã fork: https://github.com/nguyenkhoinguyen07122005-cpu/AI20K-Track5-DAY08-BaChiEm-AIRegulation
+1. ✓ Đã fork: https://github.com/nguyenkhoinguyen07122005-cpu/K5-L3-Track5-DAY08-BaChiEm-AIRegulation
 2. Settings → Collaborators: mời `ngocsangnguyen` và `daothithuphuong-1801`.
 3. Clone, chép `TEAM.md` và thư mục `huong-dan/` vào fork, commit "Luot 0", push.
 

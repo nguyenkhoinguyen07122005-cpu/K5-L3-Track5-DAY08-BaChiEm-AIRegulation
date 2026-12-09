@@ -29,11 +29,11 @@ cd $HOME\Documents
 ```
 
 ```powershell
-git clone https://github.com/nguyenkhoinguyen07122005-cpu/AI20K-Track5-DAY08-BaChiEm-AIRegulation.git
+git clone https://github.com/nguyenkhoinguyen07122005-cpu/K5-L3-Track5-DAY08-BaChiEm-AIRegulation.git
 ```
 
 ```powershell
-cd AI20K-Track5-DAY08-BaChiEm-AIRegulation; $env:PYTHONUTF8 = "1"; python check_setup.py
+cd K5-L3-Track5-DAY08-BaChiEm-AIRegulation; $env:PYTHONUTF8 = "1"; python check_setup.py
 ```
 
 Phải thấy `Sẵn sàng`. `git config user.name` và `user.email` đã đặt ở Ngày 7 thì Git nhớ (nếu đặt bằng `--global`); nếu chưa,
@@ -42,7 +42,7 @@ Phải thấy `Sẵn sàng`. `git config user.name` và `user.email` đã đặt
 ## Năm thao tác mỗi lượt
 
 ```powershell
-cd $HOME\Documents\AI20K-Track5-DAY08-BaChiEm-AIRegulation; $env:PYTHONUTF8 = "1"
+cd $HOME\Documents\K5-L3-Track5-DAY08-BaChiEm-AIRegulation; $env:PYTHONUTF8 = "1"
 ```
 
 1. `git pull` (lấy bài người trước)
