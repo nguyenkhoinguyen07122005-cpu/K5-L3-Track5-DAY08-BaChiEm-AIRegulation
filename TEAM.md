@@ -1,8 +1,8 @@
 # TEAM · Track 5 · Day 08
 
-- **Tên nhóm** BaChiEm
-- **Lớp** L3
-- **Nhóm đọc chéo ma trận nghĩa vụ của chúng tôi**
+- **Tên nhóm**: BaChiEm
+- **Lớp** L3 - Track 5
+- **Nhóm đọc chéo ma trận nghĩa vụ của chúng tôi**: Nhóm onlyVSF
 
 ## Thành viên
 
