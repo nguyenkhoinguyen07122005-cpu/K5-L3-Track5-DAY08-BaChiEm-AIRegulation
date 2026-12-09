@@ -1,7 +1,7 @@
 # TEAM · Track 5 · Day 08
 
-- **Tên nhóm**
-- **Lớp**
+- **Tên nhóm** BaChiEm
+- **Lớp** L3
 - **Nhóm đọc chéo ma trận nghĩa vụ của chúng tôi**
 
 ## Thành viên
@@ -10,8 +10,9 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
-| 1 | | | | |
-| 2 | | | | |
+| 1 | @nguyenkhoinguyen07122005-cpu | | | Lượt 1 (Chu trình 1, bậc EU) · Lượt 4 (Lab 8 bước 1–2: vai, bậc EU trong ma trận) · Lượt 7 (Lab 8 bước 6: ghi chép lab-8.md) |
+| 2 | @ngocsangnguyen | | | Lượt 2 (Chu trình 2, so sánh hai luật) · Lượt 5 (Lab 8 bước 3–4: mức Việt Nam, nghĩa vụ, quyết định) · Lượt 8 (Capstone: xếp loại rủi ro) |
+| 3 | @daothithuphuong-1801 | | | Lượt 3 (Chu trình 3, NIST AI RMF) · Lượt 6 (Lab 8 bước 5: hai ca biên) · Lượt 9 (Capstone: mục Tuân thủ pháp luật về AI của Charter) |
 
 ## Vai trong ba chu trình và Lab 8
 
@@ -19,16 +20,26 @@ Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON, Markdow
 
 | Phần | Người gõ | Người đọc | Người chạy |
 |---|---|---|---|
-| Chu trình 1 · EU AI Act | | | |
-| Chu trình 2 · Luật AI Việt Nam | | | |
-| Chu trình 3 · NIST AI RMF | | | |
-| Lab 8 | | | |
+| Chu trình 1 · EU AI Act | @nguyenkhoinguyen07122005-cpu | @ngocsangnguyen | @daothithuphuong-1801 |
+| Chu trình 2 · Luật AI Việt Nam | @ngocsangnguyen | @daothithuphuong-1801 | @nguyenkhoinguyen07122005-cpu |
+| Chu trình 3 · NIST AI RMF | @daothithuphuong-1801 | @nguyenkhoinguyen07122005-cpu | @ngocsangnguyen |
+| Lab 8 | @nguyenkhoinguyen07122005-cpu (lượt 4, 7) · @ngocsangnguyen (lượt 5, 8) · @daothithuphuong-1801 (lượt 6, 9) | @ngocsangnguyen (lượt 4, 7) · @daothithuphuong-1801 (lượt 5, 8) · @nguyenkhoinguyen07122005-cpu (lượt 6, 9) | @daothithuphuong-1801 (lượt 4, 7) · @nguyenkhoinguyen07122005-cpu (lượt 5, 8) · @ngocsangnguyen (lượt 6, 9) |
 
 ## INDIVIDUAL
 
 Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình đã làm cùng một điều mình học được.
 
-### @ten-github
+### @nguyenkhoinguyen07122005-cpu
+
+- Việc đã làm:
+- Điều học được:
+
+### @ngocsangnguyen
+
+- Việc đã làm:
+- Điều học được:
+
+### @daothithuphuong-1801
 
 - Việc đã làm:
 - Điều học được:
