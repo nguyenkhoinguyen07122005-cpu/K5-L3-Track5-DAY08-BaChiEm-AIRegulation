@@ -36,8 +36,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @ngocsangnguyen
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Phụ trách lượt 2 so sánh ba hệ thống S1–S3 theo hai luật; lượt 5 hoàn thiện mức Việt Nam, căn cứ, nghĩa vụ, quyết định và điều kiện cho 10 thẻ U01–U10; lượt 8 xếp loại 10 hệ thống trong danh mục Ngày 7 của nhóm, gồm bốn công cụ shadow A11–A14, xác định nghĩa vụ ưu tiên, chức danh chịu trách nhiệm và hạn hoàn thành. Kết quả được kiểm tra bằng script của lab; các giả định về thị trường và điểm cần Pháp chế xác nhận được ghi trong bài.
+- Điều học được: Tôi hiểu rằng tác động nội bộ cao không tự động đồng nghĩa rủi ro cao theo luật; cần xét đúng mục đích, danh mục và phạm vi thị trường. Ví dụ SafeScore và DriverFast được xếp CAO theo EU nhưng THAP theo khung Việt Nam của lab. Tôi cũng nhận ra rằng có người xem lại không mặc nhiên được miễn rủi ro cao, nghĩa vụ phải khớp vai nhà cung cấp hoặc bên triển khai, còn script chỉ kiểm hình thức chứ không thay thế lập luận pháp lý.
 
 ### @daothithuphuong-1801
 
