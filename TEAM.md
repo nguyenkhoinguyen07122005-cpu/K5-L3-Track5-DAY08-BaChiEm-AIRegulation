@@ -10,9 +10,9 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
-| 1 | @nguyenkhoinguyen07122005-cpu | | | Lượt 1 (Chu trình 1, bậc EU) · Lượt 4 (Lab 8 bước 1–2: vai, bậc EU trong ma trận) · Lượt 7 (Lab 8 bước 6: ghi chép lab-8.md) |
-| 2 | @ngocsangnguyen | | | Lượt 2 (Chu trình 2, so sánh hai luật) · Lượt 5 (Lab 8 bước 3–4: mức Việt Nam, nghĩa vụ, quyết định) · Lượt 8 (Capstone: xếp loại rủi ro) |
-| 3 | @daothithuphuong-1801 | | | Lượt 3 (Chu trình 3, NIST AI RMF) · Lượt 6 (Lab 8 bước 5: hai ca biên) · Lượt 9 (Capstone: mục Tuân thủ pháp luật về AI của Charter) |
+| 1 | @nguyenkhoinguyen07122005-cpu | Nguyễn Khôi Nguyên | 2A202603453 | Lượt 1 (Chu trình 1, bậc EU) · Lượt 4 (Lab 8 bước 1–2: vai, bậc EU trong ma trận) · Lượt 7 (Lab 8 bước 6: ghi chép lab-8.md) |
+| 2 | @ngocsangnguyen | Nguyễn Ngọc Sang | 2A202603444 | Lượt 2 (Chu trình 2, so sánh hai luật) · Lượt 5 (Lab 8 bước 3–4: mức Việt Nam, nghĩa vụ, quyết định) · Lượt 8 (Capstone: xếp loại rủi ro) |
+| 3 | @daothithuphuong-1801 | Đào Thị Thu Phương | 2A202603457 | Lượt 3 (Chu trình 3, NIST AI RMF) · Lượt 6 (Lab 8 bước 5: hai ca biên) · Lượt 9 (Capstone: mục Tuân thủ pháp luật về AI của Charter) |
 
 ## Vai trong ba chu trình và Lab 8
 
@@ -41,5 +41,5 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @daothithuphuong-1801
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Phụ trách và commit lượt 3, 6, 9. Lượt 3 xếp 8 hoạt động N1–N8 vào bốn chức năng của NIST AI RMF, mỗi chức năng 2 hoạt động; lượt 6 trình bày lập luận hai phía cho SafeScore (U02) và Phát hiện gian lận (U06), kết luận cả hai là CAO theo Phụ lục III điểm 4(b), kèm giả định và câu hỏi cho Pháp chế; lượt 9 hoàn thiện mục "Tuân thủ pháp luật về AI" của Charter, gồm 3 hệ thống rủi ro cao theo EU (A05, A08, A10), 0 theo luật Việt Nam và ba nghĩa vụ ưu tiên có hạn.
+- Điều học được: Với ca biên, kết luận phụ thuộc vào giả định nên phải ghi giả định ra. Ví dụ SafeScore là rủi ro cao nếu tài xế có quan hệ liên quan đến công việc với CaseCo; khi đó việc lập hồ sơ (profiling) từng tài xế làm mất ngoại lệ Điều 6(3), dù có người duyệt cuối. Tôi cũng hiểu rằng ngoại lệ phát hiện gian lận ở điểm 5(b) chỉ thuộc phần tín dụng, không tự động áp dụng cho điểm 4.
