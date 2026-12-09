@@ -24,12 +24,3 @@ Tổng số nghĩa vụ: EU 57, Việt Nam 21
 - U05 MoodCam (EU CAM, VN THAP)
 - U06 Phát hiện gian lận (EU CAO, VN THAP)
 
-## Ghi chú phạm vi và cách đọc
-
-- U05 chỉ được đề xuất thí điểm ở Ba Lan. Mã VN `THAP` là giá trị kỹ thuật do mẫu không hỗ trợ `NGOAI_PHAM_VI` cho cột Việt Nam, không phải kết luận phân loại hoặc cho phép triển khai tại Việt Nam. Cần Pháp chế xác nhận phạm vi áp dụng, kể cả hoạt động của CaseCo tại Việt Nam. Vì vậy không dùng U05 làm bằng chứng hai luật phân loại khác nhau; số `THAP 6` do script đếm có bao gồm dòng kỹ thuật này.
-- Các trường hợp khác biệt có thể dùng để thảo luận trên giả định của nhóm là U01, U02 và U06. Giả định quan hệ làm việc và profiling ở U02, U06 cần được làm rõ trong lập luận ca biên.
-- `VN-TC` là khuyến nghị áp dụng tiêu chuẩn tự nguyện, không phải nghĩa vụ bắt buộc. Tổng số mã do script đếm không đồng nghĩa tổng số nghĩa vụ bắt buộc.
-- Các mốc trong cột `dieu_kien` lấy từ hai bản tóm tắt của lab. Hạn chuyển tiếp Việt Nam chỉ áp dụng khi chứng minh được hệ thống đã vận hành trước 15/8/2026 và đủ điều kiện, không mặc định áp dụng cho hệ thống mới.
-- Nguồn nội bộ: [tóm tắt EU](../du-lieu/eu-ai-act-tom-tat.md), [tóm tắt Việt Nam](../du-lieu/luat-ai-vn-tom-tat.md), [mã nghĩa vụ](../du-lieu/nghia-vu.csv). Báo cáo phục vụ tình huống giả lập của lab.
-- Phần bảng và thống kê được script sinh tự động; phần ghi chú này được bổ sung khi làm lượt 5 và cần giữ lại nếu tái sinh báo cáo.
-
