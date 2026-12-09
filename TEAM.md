@@ -31,8 +31,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @nguyenkhoinguyen07122005-cpu
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Lập fork, phân công và hướng dẫn cho nhóm. Gõ và commit 3 lượt: lượt 1 xếp bậc EU cho 6 tình huống E1–E6 (2 CAM, 2 CAO, 1 MINH_BACH, 1 TOI_THIEU) có căn cứ Điều 5, Phụ lục III điểm 4(a), 5(b), Điều 50; lượt 4 xác định vai của CaseCo và bậc EU cho 10 thẻ, nhận ra CaseCo là bên triển khai với FaceCheck, Robotaxi, quảng cáo và xếp NGOAI_PHAM_VI (Điều 2) cho 3 hệ thống chỉ dùng ở Việt Nam; lượt 7 viết ghi chép lab-8.md (MoodCam EU CAM nhưng VN THAP, chọn EU-DG cho DriverFast dựa trên tỷ số duyệt 0,66 và 0,77).
+- Điều học được: Qua bài tập, tôi hiểu rằng việc phân loại AI không chỉ dựa vào mức độ rủi ro mà còn phụ thuộc vào mục đích sử dụng và vai trò của từng bên. Tôi cũng học được cách đối chiếu tình huống thực tế với điều luật cụ thể để đưa ra kết luận có căn cứ.
 
 ### @ngocsangnguyen
 
